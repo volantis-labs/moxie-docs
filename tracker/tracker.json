@@ -514,6 +514,23 @@
       "created_at": "2026-11-27T21:58:16.835Z",
       "updated_at": "2026-11-27T21:58:16.904Z",
       "closed_at": "2026-11-27T21:58:16.904Z"
+    },
+    {
+      "id": 29,
+      "key": "DOCS-29",
+      "title": "Remove the security report row from the settings reference",
+      "description": "WF-1653 removes the Report a security issue row from Help & about. Remove references to the in-app row from the English, German, French and Dutch docs, and keep independent security reporting guidance. Refresh the translation source hashes and verify the site check and build.",
+      "status": "done",
+      "type": "bug",
+      "epic_id": 2,
+      "themes": [
+        "content"
+      ],
+      "labels": [],
+      "resolution": "Removed the in-app security reporting row from all four settings references and refreshed the translation hashes. The site search found no additional references to the removed row. The site check and build passed, internal links were valid, and all 14 tracker tests passed. All four generated settings pages still show the general issue row. No follow-up tickets.",
+      "created_at": "2026-12-09T17:33:23.797Z",
+      "updated_at": "2026-12-09T17:34:15.910Z",
+      "closed_at": "2026-12-09T17:34:15.910Z"
     }
   ],
   "dependencies": [
