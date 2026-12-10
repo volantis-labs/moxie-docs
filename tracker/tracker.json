@@ -548,6 +548,21 @@
       "created_at": "2026-12-10T01:33:56.145Z",
       "updated_at": "2026-12-10T01:40:05.397Z",
       "closed_at": "2026-12-10T01:40:05.395Z"
+    },
+    {
+      "id": 31,
+      "key": "DOCS-31",
+      "title": "Privacy page: Meet extension, Google user data, hashed email",
+      "description": "Needed for the Google OAuth review (WF-767) and the Chrome Web Store review (WF-112); both point to /moxie/docs/data/privacy/.\n1. data/privacy.mdx (en, de, fr, nl): add a section \"Moxie for Google Meet\": the extension runs only on meet.google.com; it reads participant names, who is speaking, and slides another participant presents; it sends them only to the Moxie app on the same Mac through Chrome native messaging; it connects to no server; Moxie stores the data on the Mac with the note.\n2. data/privacy.mdx: add a \"Google user data\" paragraph: Moxie reads calendar events and the calendar list read-only, keeps them on the Mac, never sends them to a Moxie server or anyone else, and its use of Google data follows the Google API Services User Data Policy, including the Limited Use requirements.\n3. data/diagnostics.mdx (4 languages): after WF-1672 lands, replace \"can also send the email address of your signed-in account\" with \"can also send a one-way hash of your signed-in account's email address, never the address itself\".\nPlain short words; match the existing page style.\n",
+      "status": "todo",
+      "type": "story",
+      "epic_id": null,
+      "themes": [],
+      "labels": [],
+      "resolution": null,
+      "created_at": "2026-12-10T06:11:42.966Z",
+      "updated_at": "2026-12-10T06:11:42.966Z",
+      "closed_at": null
     }
   ],
   "dependencies": [
