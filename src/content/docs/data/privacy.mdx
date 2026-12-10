@@ -3,15 +3,23 @@ title: Privacy
 description: What stays on your Mac and when Moxie uses the network.
 ---
 
-Moxie makes the transcript, the speaker names and the summaries on your Mac. Moxie does not send your meeting content from your Mac.
+Moxie makes transcripts, names speakers and makes summaries on your Mac. Your meeting content stays there.
 
 ## What stays on your Mac
 
 | Data | What Moxie does |
 | --- | --- |
-| Audio | Moxie keeps the audio only until it processes the note. Then Moxie deletes the audio. If a step fails, Moxie keeps the audio for a retry. |
+| Audio | Moxie deletes audio after it processes the note. If a step fails, Moxie keeps the audio for a retry. |
 | Transcripts, notes, summaries, speaker names, screen text | Moxie stores them on your Mac. |
-| Calendar events | Moxie reads your calendar read-only and stores the events on your Mac. |
+| Calendar events | Moxie has read-only access and stores events on your Mac. |
+
+## Moxie for Google Meet
+
+The Chrome and Edge extension runs only on `meet.google.com`. It reads participant names, detects who speaks and captures slides others present. Chrome native messaging sends this data only to the Moxie app on the same Mac. The extension connects to no server. Moxie saves the data with the note on your Mac.
+
+## Google user data
+
+Moxie has read-only access to your Google Calendar events and calendar list. Both stay on your Mac. Moxie never sends them to its servers or anyone else. Moxie follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including its Limited Use requirements.
 
 ## Protect the notes on disk
 
@@ -29,11 +37,11 @@ If FileVault is off, **Settings → Your data** shows **FileVault is off**. Clic
 | Diagnostics | When diagnostics are on. See [Diagnostics](/moxie/docs/data/diagnostics/). |
 | Work email form | Only if you submit **Share work email…** |
 
-When you delete a note, Moxie does not delete your exported files, backups or Time Machine copies.
+When you delete a note, your exports, backups and Time Machine copies stay.
 
 ## Example
 
-To see the full notice in the app, go to **Settings → Your data → Privacy notice**.
+Read the in-app notice under **Settings → Your data → Privacy notice**.
 
 Read the full [privacy policy](https://volantislabs.dev/moxie/privacy/).
 

@@ -1,18 +1,26 @@
 ---
 title: Confidentialité
 description: Découvrez ce qui reste sur votre Mac et quand Moxie utilise le réseau.
-sourceHash: 63e567d4817e
+sourceHash: 0471b0016b2f
 ---
 
-Moxie produit la transcription, les noms des intervenants et les résumés sur votre Mac. Moxie n’envoie pas le contenu de vos réunions à l’extérieur du Mac.
+Moxie produit les transcriptions et les résumés et nomme les intervenants sur votre Mac. Le contenu de vos réunions y reste.
 
 ## Ce qui reste sur votre Mac
 
 | Données | Traitement par Moxie |
 | --- | --- |
-| Audio | Moxie conserve l’audio le temps de traiter la note, puis le supprime. Si une étape échoue, Moxie garde l’audio pour réessayer. |
+| Audio | Moxie supprime l’audio après le traitement de la note. Si une étape échoue, Moxie garde l’audio pour réessayer. |
 | Transcriptions, notes, résumés, noms des intervenants et texte à l’écran | Moxie les conserve sur votre Mac. |
-| Événements du calendrier | Moxie accède à votre calendrier en lecture seule et enregistre les événements sur votre Mac. |
+| Événements du calendrier | Moxie accède aux événements en lecture seule et les conserve sur votre Mac. |
+
+## Moxie for Google Meet
+
+L’extension pour Chrome et Edge fonctionne uniquement sur `meet.google.com`. Elle lit les noms des participants, détecte qui parle et capture les diapositives que d’autres participants présentent. La messagerie native de Chrome envoie ces données uniquement à l’app Moxie sur le même Mac. L’extension ne se connecte à aucun serveur. Moxie conserve ces données avec la note sur votre Mac.
+
+## Données utilisateur Google
+
+Moxie accède en lecture seule aux événements et à la liste de vos agendas Google. Ces données restent sur votre Mac. Moxie ne les envoie ni à ses serveurs ni à un tiers. Moxie utilise les données Google selon les [règles relatives aux données utilisateur des services d’API Google](https://developers.google.com/terms/api-services-user-data-policy), y compris les exigences d’utilisation limitée (Limited Use).
 
 ## Protéger les notes sur le disque
 
@@ -34,7 +42,7 @@ Lorsque vous supprimez une note, vos fichiers exportés, vos sauvegardes et vos 
 
 ## Exemple
 
-Pour lire la notice complète dans l’app, ouvrez **Réglages → Vos données → Notice sur la confidentialité**.
+Lisez la notice dans l’app sous **Réglages → Vos données → Notice sur la confidentialité**.
 
 Consultez la [politique de confidentialité](https://volantislabs.dev/moxie/privacy/) complète.
 

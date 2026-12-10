@@ -1,18 +1,26 @@
 ---
 title: Datenschutz
 description: Was auf Ihrem Mac bleibt und wann Moxie das Netzwerk nutzt.
-sourceHash: 63e567d4817e
+sourceHash: 0471b0016b2f
 ---
 
-Moxie erstellt das Transkript, die Sprechernamen und die Zusammenfassungen auf Ihrem Mac. Moxie versendet keine Meetinginhalte.
+Moxie erstellt Transkripte und Zusammenfassungen und benennt die Sprecher auf Ihrem Mac. Ihre Meetinginhalte bleiben dort.
 
 ## Was auf Ihrem Mac bleibt
 
 | Daten | Verarbeitung durch Moxie |
 | --- | --- |
-| Audio | Moxie behält die Aufnahme, bis die Notiz verarbeitet ist. Dann löscht Moxie die Aufnahme. Schlägt ein Schritt fehl, behält Moxie sie für einen neuen Versuch. |
+| Audio | Moxie löscht die Aufnahme nach der Verarbeitung der Notiz. Schlägt ein Schritt fehl, behält Moxie sie für einen neuen Versuch. |
 | Transkripte, Notizen, Zusammenfassungen, Sprechernamen und Bildschirmtext | Moxie speichert sie auf Ihrem Mac. |
-| Kalenderereignisse | Moxie liest Ihren Kalender ohne Schreibzugriff und speichert die Ereignisse auf Ihrem Mac. |
+| Kalenderereignisse | Moxie hat nur Lesezugriff und speichert die Ereignisse auf Ihrem Mac. |
+
+## Moxie for Google Meet
+
+Die Erweiterung für Chrome und Edge läuft nur auf `meet.google.com`. Sie liest die Namen der Teilnehmer und erkennt, wer gerade spricht. Sie erfasst Folien, die andere Teilnehmer zeigen. Über Chrome Native Messaging sendet sie die Daten nur an die Moxie-App auf demselben Mac. Die Erweiterung verbindet sich mit keinem Server. Moxie speichert die Daten mit der Notiz auf Ihrem Mac.
+
+## Google-Nutzerdaten
+
+Moxie hat nur Lesezugriff auf Ihre Google-Kalenderereignisse und Ihre Kalenderliste. Beides bleibt auf Ihrem Mac. Moxie sendet die Daten weder an eigene Server noch an andere Empfänger. Moxie nutzt Google-Daten gemäß der [Richtlinie für Nutzerdaten in Google API-Diensten](https://developers.google.com/terms/api-services-user-data-policy), einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).
 
 ## Notizen auf dem Datenträger schützen
 
@@ -34,7 +42,7 @@ Wenn Sie eine Notiz löschen, bleiben Ihre exportierten Dateien, Sicherungen und
 
 ## Beispiel
 
-Den vollständigen Hinweis finden Sie in der App unter **Einstellungen → Ihre Daten → Datenschutzhinweis**.
+Lesen Sie den Hinweis in der App unter **Einstellungen → Ihre Daten → Datenschutzhinweis**.
 
 Lesen Sie die vollständige [Datenschutzerklärung](https://volantislabs.dev/moxie/privacy/).
 
