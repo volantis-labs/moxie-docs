@@ -1,0 +1,47 @@
+---
+title: Warum Microsoft „Nicht verifiziert“ anzeigt
+description: Erfahren Sie, warum Microsoft diesen Hinweis zeigt und worauf Moxie zugreifen kann.
+sourceHash: 89decc9d5e1e
+---
+
+Microsoft zeigt **Nicht verifiziert** an, weil Microsoft den Herausgeber von Moxie nicht verifiziert hat. Die Verifizierung erfordert ein eingetragenes Unternehmen. Anup Ghatage veröffentlicht Moxie als Einzelperson unter dem Namen Volantis Labs.
+
+Anup signiert Moxie mit seiner Apple Developer ID. Apple notarisiert die App. [Moxie-Website](https://volantislabs.dev/moxie/) · [Datenschutzerklärung](https://volantislabs.dev/moxie/privacy/) · [Kontakt](mailto:hello@getmoxieapp.com)
+
+## Worauf Moxie zugreifen kann
+
+- `openid` meldet Sie an.
+- `profile` liefert Profildaten wie Ihren Namen.
+- `email` liefert Ihre E-Mail-Adresse, wenn sie verfügbar ist.
+- `offline_access` erneuert den Zugriff ohne erneute Anmeldung.
+- `User.Read` liest Ihr Microsoft-Profil.
+- `Calendars.ReadBasic` liest grundlegende Termindaten wie Titel und Uhrzeit.
+
+Moxie hat nur Lesezugriff auf Ihren Kalender. Ihre Termine gelangen direkt von Microsoft auf Ihren Mac, ohne Moxie-Server. Für den Kalenderzugriff kontaktiert Moxie nur `login.microsoftonline.com` und `graph.microsoft.com`. Das können Sie mit einem Netzwerkmonitor prüfen.
+
+## Zugriff entfernen
+
+Öffnen Sie für ein persönliches Konto **Microsoft-Konto → Datenschutz → [Apps und Dienste](https://account.live.com/consent/Manage)**.
+
+1. Wählen Sie neben **Moxie** die Option **Bearbeiten**.
+2. Wählen Sie **Diese Berechtigungen entfernen**.
+
+Öffnen Sie für ein Arbeitskonto [Meine Apps](https://myapplications.microsoft.com/).
+
+1. Öffnen Sie für **Moxie** das Menü **… → Anwendung verwalten**.
+2. Wählen Sie **Berechtigungen widerrufen**.
+
+Bitten Sie Ihre IT-Administration, Berechtigungen zu entfernen, die sie erteilt hat.
+
+## Für die IT-Administration
+
+1. Melden Sie sich im [Microsoft Entra Admin Center](https://entra.microsoft.com/) an.
+2. Wählen Sie Ihren Mandanten (`<your-tenant>`).
+3. Öffnen Sie **Entra ID → Unternehmensanwendungen → Alle Anwendungen → Moxie → Sicherheit → Berechtigungen**.
+4. Prüfen Sie die Berechtigungen.
+5. Wenn Sie zustimmen, wählen Sie **Administratoreinwilligung erteilen**.
+
+## Verwandte Themen
+
+- [Anmelden und Kalender verbinden](/moxie/docs/de/get-started/sign-in/)
+- [Einstellungen für das Kalenderkonto](/moxie/docs/de/reference/settings/#allgemein)

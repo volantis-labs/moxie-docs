@@ -1,0 +1,46 @@
+---
+title: Why Microsoft says unverified
+description: Learn why Microsoft shows this label and what Moxie can access.
+---
+
+Microsoft shows **Unverified** because it has not verified Moxie’s publisher. Verification requires a registered business. Anup Ghatage publishes Moxie as an individual under the name Volantis Labs.
+
+Anup signs Moxie with his Apple Developer ID. Apple notarizes the app. [Moxie website](https://volantislabs.dev/moxie/) · [Privacy policy](https://volantislabs.dev/moxie/privacy/) · [Contact](mailto:hello@getmoxieapp.com)
+
+## What Moxie can access
+
+- `openid` signs you in.
+- `profile` provides profile details such as your name.
+- `email` provides your email address when available.
+- `offline_access` renews access without another sign-in.
+- `User.Read` reads your Microsoft profile.
+- `Calendars.ReadBasic` reads basic event details, such as titles and times.
+
+Calendar access is read-only. Events go directly from Microsoft to your Mac, without a Moxie server. Moxie contacts only `login.microsoftonline.com` and `graph.microsoft.com` for calendar access. Check with a network monitor.
+
+## Remove access
+
+For a personal account, go to **Microsoft account → Privacy → [Apps and services](https://account.live.com/consent/Manage)**.
+
+1. Select **Edit** next to **Moxie**.
+2. Select **Remove these permissions**.
+
+For a work account, open [My Apps](https://myapplications.microsoft.com/).
+
+1. Open **… → Manage your application** for **Moxie**.
+2. Select **Revoke Permissions**.
+
+Ask IT to remove permissions that an admin granted.
+
+## For IT admins
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/).
+2. Select your tenant (`<your-tenant>`).
+3. Go to **Entra ID → Enterprise applications → All applications → Moxie → Security → Permissions**.
+4. Review the permissions.
+5. If you approve them, select **Grant admin consent**.
+
+## Related
+
+- [Sign in and connect your calendar](/moxie/docs/get-started/sign-in/)
+- [Calendar account settings](/moxie/docs/reference/settings/#general)

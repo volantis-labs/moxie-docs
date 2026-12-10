@@ -1,0 +1,47 @@
+---
+title: Waarom Microsoft ‘Niet geverifieerd’ toont
+description: Lees waarom Microsoft dit meldt en welke gegevens Moxie mag lezen.
+sourceHash: 89decc9d5e1e
+---
+
+Microsoft toont **Niet geverifieerd** omdat Microsoft de uitgever van Moxie niet heeft geverifieerd. Voor verificatie is een geregistreerd bedrijf nodig. Anup Ghatage publiceert Moxie als particulier onder de naam Volantis Labs.
+
+Anup ondertekent Moxie met zijn Apple Developer ID. Apple notariseert de app. [Moxie-website](https://volantislabs.dev/moxie/) · [Privacybeleid](https://volantislabs.dev/moxie/privacy/) · [Contact](mailto:hello@getmoxieapp.com)
+
+## Wat Moxie mag lezen
+
+- Met `openid` meldt u zich aan.
+- `profile` geeft profielgegevens door, zoals uw naam.
+- `email` geeft uw e-mailadres door als het beschikbaar is.
+- `offline_access` verlengt de toegang zonder dat u zich opnieuw aanmeldt.
+- `User.Read` leest uw Microsoft-profiel.
+- `Calendars.ReadBasic` leest basisgegevens van afspraken, zoals titel en tijd.
+
+Moxie heeft alleen leestoegang tot uw agenda. Uw afspraken gaan rechtstreeks van Microsoft naar uw Mac, zonder Moxie-server. Voor agendatoegang maakt Moxie alleen verbinding met `login.microsoftonline.com` en `graph.microsoft.com`. U kunt dit controleren met een netwerkmonitor.
+
+## Toegang intrekken
+
+Ga voor een persoonlijk account naar **Microsoft-account → Privacy → [Apps en services](https://account.live.com/consent/Manage)**.
+
+1. Kies **Bewerken** naast **Moxie**.
+2. Kies **Deze machtigingen verwijderen**.
+
+Open voor een werkaccount [Mijn apps](https://myapplications.microsoft.com/).
+
+1. Open **… → Uw toepassing beheren** voor **Moxie**.
+2. Kies **Machtigingen intrekken**.
+
+Vraag uw IT-beheerder om machtigingen in te trekken die deze heeft verleend.
+
+## Voor IT-beheerders
+
+1. Meld u aan bij het [Microsoft Entra-beheercentrum](https://entra.microsoft.com/).
+2. Selecteer uw tenant (`<your-tenant>`).
+3. Ga naar **Entra ID → Bedrijfstoepassingen → Alle toepassingen → Moxie → Beveiliging → Machtigingen**.
+4. Controleer de machtigingen.
+5. Kies **Beheerderstoestemming verlenen** als u akkoord gaat.
+
+## Zie ook
+
+- [Aanmelden en uw agenda verbinden](/moxie/docs/nl/get-started/sign-in/)
+- [Instellingen van uw agenda-account](/moxie/docs/nl/reference/settings/#algemeen)

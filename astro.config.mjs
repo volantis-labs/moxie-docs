@@ -33,6 +33,7 @@ export default defineConfig({
           'get-started/install',
           'get-started/requirements',
           'get-started/sign-in',
+          'get-started/microsoft-unverified',
           'get-started/permissions',
           'get-started/first-meeting',
         ]),

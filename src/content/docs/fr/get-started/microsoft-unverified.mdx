@@ -1,0 +1,47 @@
+---
+title: Pourquoi Microsoft affiche « Non vérifié »
+description: Découvrez pourquoi Microsoft affiche cette mention et ce que Moxie peut consulter.
+sourceHash: 89decc9d5e1e
+---
+
+Microsoft affiche **Non vérifié** parce qu’il n’a pas vérifié l’éditeur de Moxie. Cette vérification exige une entreprise enregistrée. Anup Ghatage publie Moxie à titre individuel sous le nom Volantis Labs.
+
+Anup signe Moxie avec son identifiant Apple Developer ID. Apple notarise l’app. [Site de Moxie](https://volantislabs.dev/moxie/) · [Politique de confidentialité](https://volantislabs.dev/moxie/privacy/) · [Contact](mailto:hello@getmoxieapp.com)
+
+## Ce que Moxie peut consulter
+
+- `openid` vous permet de vous connecter.
+- `profile` fournit des données de profil, comme votre nom.
+- `email` fournit votre adresse e-mail si elle est disponible.
+- `offline_access` renouvelle l’accès sans nouvelle connexion.
+- `User.Read` lit votre profil Microsoft.
+- `Calendars.ReadBasic` lit les données de base des événements, comme le titre et l’heure.
+
+Moxie accède à votre calendrier en lecture seule. Vos événements passent directement de Microsoft à votre Mac, sans serveur Moxie. Pour accéder au calendrier, Moxie contacte uniquement `login.microsoftonline.com` et `graph.microsoft.com`. Vous pouvez le vérifier avec un moniteur réseau.
+
+## Retirer l’accès
+
+Pour un compte personnel, ouvrez **Compte Microsoft → Confidentialité → [Applications et services](https://account.live.com/consent/Manage)**.
+
+1. Sélectionnez **Modifier** à côté de **Moxie**.
+2. Sélectionnez **Supprimer ces autorisations**.
+
+Pour un compte professionnel, ouvrez [Mes applications](https://myapplications.microsoft.com/).
+
+1. Ouvrez **… → Gérer votre application** pour **Moxie**.
+2. Sélectionnez **Révoquer les autorisations**.
+
+Demandez au service informatique de retirer les autorisations qu’il a accordées.
+
+## Pour le service informatique
+
+1. Connectez-vous au [Centre d’administration Microsoft Entra](https://entra.microsoft.com/).
+2. Sélectionnez votre locataire (`<your-tenant>`).
+3. Ouvrez **Entra ID → Applications d’entreprise → Toutes les applications → Moxie → Sécurité → Autorisations**.
+4. Vérifiez les autorisations.
+5. Si vous les approuvez, sélectionnez **Accorder le consentement administrateur**.
+
+## Voir aussi
+
+- [Se connecter et associer son calendrier](/moxie/docs/fr/get-started/sign-in/)
+- [Réglages du compte de calendrier](/moxie/docs/fr/reference/settings/#général)

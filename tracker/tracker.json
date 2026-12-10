@@ -531,6 +531,23 @@
       "created_at": "2026-12-09T17:33:23.797Z",
       "updated_at": "2026-12-09T17:34:15.910Z",
       "closed_at": "2026-12-09T17:34:15.910Z"
+    },
+    {
+      "id": 30,
+      "key": "DOCS-30",
+      "title": "Explain Microsoft's unverified label",
+      "description": "Deliver WF-1667 item 2. Add a page in English, German, French, and Dutch that explains Microsoft publisher verification, the scopes Moxie requests, calendar data flow, the publisher and contact details, how to remove access, and the Entra admin consent path. Link it from sign-in and calendar settings in each language. Include a direct admin consent URL only if the Microsoft client ID is in public, committed build configuration. The provider sends email in addition to the five scopes listed in WF-1667. Document all six. Verify with npm run check and npm run build.",
+      "status": "done",
+      "type": "story",
+      "epic_id": 2,
+      "themes": [
+        "content"
+      ],
+      "labels": [],
+      "resolution": "Added the Microsoft publisher verification page in English, German, French, and Dutch. Linked it from sign-in and calendar settings. Documented all six scopes the provider sends, including email, and used the Entra admin center path because no public client ID was available. npm run check and npm run build both exited 0. Checked the four built pages, their links and their scope lists. The app work remains with WF-1667 item 1.",
+      "created_at": "2026-12-10T01:33:56.145Z",
+      "updated_at": "2026-12-10T01:40:05.397Z",
+      "closed_at": "2026-12-10T01:40:05.395Z"
     }
   ],
   "dependencies": [
