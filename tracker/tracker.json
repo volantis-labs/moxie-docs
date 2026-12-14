@@ -580,6 +580,21 @@
       "created_at": "2026-12-14T06:29:40.379Z",
       "updated_at": "2026-12-14T06:30:13.305Z",
       "closed_at": "2026-12-14T06:30:13.305Z"
+    },
+    {
+      "id": 33,
+      "key": "DOCS-33",
+      "title": "Name Webex and Slack huddles as detected meeting apps",
+      "description": "The app detects meetings in Zoom, Microsoft Teams, Google Meet, Webex and Slack huddles. The page Start and stop a recording names only the first three. Add Webex and Slack huddles in en, de, fr and nl.",
+      "status": "done",
+      "type": "story",
+      "epic_id": null,
+      "themes": [],
+      "labels": [],
+      "resolution": "Added Webex and Slack huddles to the detection sentence in en, de, fr and nl. sourceHash restamped; npm test passes.",
+      "created_at": "2026-12-14T14:50:15.758Z",
+      "updated_at": "2026-12-14T14:50:24.121Z",
+      "closed_at": "2026-12-14T14:50:24.120Z"
     }
   ],
   "dependencies": [
