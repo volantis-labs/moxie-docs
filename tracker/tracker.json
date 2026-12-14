@@ -563,6 +563,23 @@
       "created_at": "2026-12-10T06:11:42.966Z",
       "updated_at": "2026-12-10T06:26:40.510Z",
       "closed_at": "2026-12-10T06:26:40.509Z"
+    },
+    {
+      "id": 32,
+      "key": "DOCS-32",
+      "title": "Give the docs home page a descriptive search title in all languages",
+      "description": "Goal: Google shows the docs home page as 'Moxie Docs | Moxie Docs'. Give it a title that says what the product is, so searchers click it. Accept: English 'How to use Moxie, the AI meeting notes app for Mac | Moxie Docs', with de, fr and nl translations and new sourceHash; the sidebar entry stays short; npm test and npm run build pass.",
+      "status": "done",
+      "type": "story",
+      "epic_id": 5,
+      "themes": [
+        "content"
+      ],
+      "labels": [],
+      "resolution": "Docs home title in en, de, fr, nl now says what Moxie is (en: 'How to use Moxie, the AI meeting notes app for Mac | Moxie Docs'); short sidebar label per language; sourceHash updated. Verified: npm test passes (0 errors), npm run build passes (165 pages, link check), titles checked in dist.",
+      "created_at": "2026-12-14T06:29:40.379Z",
+      "updated_at": "2026-12-14T06:30:13.305Z",
+      "closed_at": "2026-12-14T06:30:13.305Z"
     }
   ],
   "dependencies": [
